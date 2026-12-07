@@ -5,35 +5,35 @@ export default function ImportantDates() {
     {
       icon: <Megaphone className="w-6 h-6" />,
       title: "Call for Papers Announcement",
-      date: "15th October, 2026",
+      date: "14th December, 2026",
       status: "upcoming",
       color: "from-green-600 to-green-700"
     },
     {
       icon: <FileText className="w-6 h-6" />,
       title: "Paper Submission",
-      date: "31st December, 2026",
+      date: "February, 2027",
       status: "upcoming",
       color: "from-green-600 to-green-700"
     },
     {
       icon: <CheckCircle className="w-6 h-6" />,
       title: "Notification of Acceptance",
-      date: "30th January, 2027",
+      date: "March, 2027",
       status: "upcoming",
       color: "from-emerald-600 to-emerald-700"
     },
     {
       icon: <Users className="w-6 h-6" />,
       title: "Final Camera Ready Paper",
-      date: "28th February, 2027",
+      date: "Early April, 2027",
       status: "upcoming",
       color: "from-emerald-600 to-emerald-700"
     },
     {
       icon: <Calendar className="w-6 h-6" />,
       title: "Date of Conference",
-      date: "17th & 18th April 2027",
+      date: "3rd & 4th April 2027",
       status: "highlighted",
       color: "from-orange-600 to-red-600"
     }

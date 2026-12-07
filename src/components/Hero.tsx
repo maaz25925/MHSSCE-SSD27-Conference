@@ -25,7 +25,7 @@ export default function Hero() {
         </div>
 
         <h1 className="text-4xl sm:text-5xl md:text-7xl font-bold mb-6 leading-tight">
-          IEEE AISmartSSD 2027
+          SmartSSD 2027
         </h1>
 
         <p className="text-xl sm:text-2xl md:text-3xl mb-4 font-light">
