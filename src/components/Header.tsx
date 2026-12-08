@@ -25,7 +25,7 @@ export default function Header() {
             />
             <div className="hidden md:flex items-center space-x-2">
               <h1 className="text-base font-semibold text-gray-900">MHSSCE</h1>
-              <span className="text-xs text-gray-600">SmartSSD 2027</span>
+              <span className="text-xs text-gray-600">AI SmartSSD 2027</span>
             </div>
           </div>
 

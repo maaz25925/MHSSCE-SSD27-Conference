@@ -52,7 +52,7 @@ export default function Registration() {
           </h2>
           <div className="w-24 h-1 bg-gradient-to-r from-green-600 to-green-500 mx-auto mb-6"></div>
           <p className="text-lg text-gray-600 max-w-3xl mx-auto mb-4">
-            Register now to secure your spot at SmartSSD 2027
+            Register now to secure your spot at AI SmartSSD 2027
           </p>
         </div>
 

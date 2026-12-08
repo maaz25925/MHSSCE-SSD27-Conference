@@ -36,7 +36,7 @@ export default function Speakers() {
     {
       title: "Committee Members",
       icon: ShieldCheck,
-      description: "Leadership and coordination team steering SmartSSD 2027.",
+      description: "Leadership and coordination team steering AI SmartSSD 2027.",
       entries: [
         {
           label: "Chief Patron",
@@ -130,7 +130,7 @@ export default function Speakers() {
     {
       title: "Keynote Speakers",
       icon: Users,
-      description: "Distinguished speakers presenting keynote addresses at SmartSSD 2027.",
+      description: "Distinguished speakers presenting keynote addresses at AI SmartSSD 2027.",
       entries: [
         {
           members: [{ name: "Dr. M. Tanveer, Professor, IIT Indore", image: drMTanveerImage }]
@@ -173,7 +173,7 @@ export default function Speakers() {
           </h2>
           <div className="w-24 h-1 bg-gradient-to-r from-green-600 to-green-500 mx-auto mb-6"></div>
           <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-            Official committee roster for SmartSSD 2027 covering leadership, advisory, technical, operational, and hospitality roles.
+            Official committee roster for AI SmartSSD 2027 covering leadership, advisory, technical, operational, and hospitality roles.
           </p>
         </div>
 
