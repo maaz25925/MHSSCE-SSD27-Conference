@@ -78,8 +78,8 @@ export default function Registration() {
                         <thead className="bg-gray-50">
                           <tr>
                             <th className="px-4 py-3 text-left font-semibold text-gray-900 border-b border-gray-200">Category</th>
-                            <th className="px-4 py-3 text-left font-semibold text-gray-900 border-b border-gray-200">IEEE Members</th>
-                            <th className="px-4 py-3 text-left font-semibold text-gray-900 border-b border-gray-200">Non-IEEE Members</th>
+                            <th className="px-4 py-3 text-left font-semibold text-gray-900 border-b border-gray-200"> Members</th>
+                            <th className="px-4 py-3 text-left font-semibold text-gray-900 border-b border-gray-200">Non- Members</th>
                           </tr>
                         </thead>
                         <tbody className="divide-y divide-gray-200">
