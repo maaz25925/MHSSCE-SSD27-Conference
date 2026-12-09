@@ -79,29 +79,24 @@ export default function Registration() {
                           <tr>
                             <th className="px-4 py-3 text-left font-semibold text-gray-900 border-b border-gray-200">Category</th>
                             <th className="px-4 py-3 text-left font-semibold text-gray-900 border-b border-gray-200"> Members</th>
-                            <th className="px-4 py-3 text-left font-semibold text-gray-900 border-b border-gray-200">Non- Members</th>
                           </tr>
                         </thead>
                         <tbody className="divide-y divide-gray-200">
                           <tr className="hover:bg-gray-50 transition-colors">
                             <td className="px-4 py-4 font-medium text-gray-900">Indian Author - Student (UG/PG/Research Scholar)</td>
-                            <td className="px-4 py-4 text-green-600 font-semibold">₹ 6,000</td>
-                            <td className="px-4 py-4 text-green-600 font-semibold">₹ 8,000</td>
+                            <td className="px-4 py-4 text-green-600 font-semibold">₹ 2,500</td>
                           </tr>
                           <tr className="hover:bg-gray-50 transition-colors">
                             <td className="px-4 py-4 font-medium text-gray-900">Indian Author - Faculty / Academician</td>
-                            <td className="px-4 py-4 text-green-600 font-semibold">₹ 8,000</td>
-                            <td className="px-4 py-4 text-green-600 font-semibold">₹ 9,000</td>
+                            <td className="px-4 py-4 text-green-600 font-semibold">₹ 3,000</td>
                           </tr>
                           <tr className="hover:bg-gray-50 transition-colors">
                             <td className="px-4 py-4 font-medium text-gray-900">Indian Author - Corporate Sector / Others</td>
-                            <td className="px-4 py-4 text-green-600 font-semibold">₹ 9,000</td>
-                            <td className="px-4 py-4 text-green-600 font-semibold">₹ 10,000</td>
+                            <td className="px-4 py-4 text-green-600 font-semibold">₹ 3,500</td>
                           </tr>
                           <tr className="hover:bg-gray-50 transition-colors">
                             <td className="px-4 py-4 font-medium text-gray-900">Foreign Author - Academic / Research Scholar / Corporate Sector</td>
-                            <td className="px-4 py-4 text-green-600 font-semibold">$ 200</td>
-                            <td className="px-4 py-4 text-green-600 font-semibold">$ 300</td>
+                            <td className="px-4 py-4 text-green-600 font-semibold">$ 100</td>
                           </tr>
                         </tbody>
                       </table>
