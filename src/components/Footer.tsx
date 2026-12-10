@@ -73,7 +73,12 @@ export default function Footer() {
         </div>
 
         <div className="border-t border-gray-800 pt-8">
-          <div className="flex flex-col md:flex-row justify-between items-center gap-4">
+          <p className="mx-auto max-w-4xl text-center text-xs sm:text-sm leading-relaxed text-gray-400 mb-6">
+            The Microsoft CMT service was used for managing the peer-reviewing process for this conference.
+            This service was provided for free by Microsoft and they bore all expenses, including costs
+            for Azure cloud services as well as for software development and support.
+          </p>
+          <div className="flex flex-col md:flex-row justify-center items-center gap-4">
             <p className="text-gray-400 text-sm text-center md:text-left">
               © 2026 M.H. Saboo Siddik College of Engineering. All rights reserved.
             </p>
