@@ -44,10 +44,10 @@ export default function Registration() {
   };
 
   return (
-    <section id="registration" className="py-20 bg-gradient-to-br from-gray-50 to-green-50">
+    <section id="registration" className="py-14 sm:py-20 bg-gradient-to-br from-gray-50 to-green-50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4">
+          <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-gray-900 mb-4 text-balance">
             Registration
           </h2>
           <div className="w-24 h-1 bg-gradient-to-r from-green-600 to-green-500 mx-auto mb-6"></div>
@@ -62,9 +62,9 @@ export default function Registration() {
                 <ClipboardList className="w-10 h-10" />
               </div>
               <h3 className="text-2xl font-bold mb-2 text-center">Registration Fees</h3>
-            <div className="p-6">
-              <div className="overflow-x-auto">
-                <div className="min-w-[1000px]">
+            <div className="p-2 sm:p-6">
+              <div className="overflow-x-auto rounded-lg border border-gray-200">
+                <div className="min-w-full">
                   {/* Category: Author */}
                   {/* <div className="bg-gradient-to-r from-green-500 to-blue-600 text-white mb-4 rounded-lg">
                     <div className="p-4">
@@ -119,7 +119,7 @@ export default function Registration() {
           </div>
         </div>
 
-        <div className="bg-white rounded-xl shadow-lg p-8">
+        <div className="bg-white rounded-xl shadow-lg p-5 sm:p-8">
           <h3 className="text-2xl font-bold text-gray-900 mb-6 text-center">Registration Guidelines</h3>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             <div>

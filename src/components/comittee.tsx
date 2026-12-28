@@ -147,7 +147,7 @@ export default function Speakers() {
           <img
             src={member.image}
             alt=""
-            className="w-40 h-40 md:w-48 md:h-48 rounded-2xl object-cover shadow-2xl border-4 border-white/80 hover:border-green-200 transition-all duration-300 mx-auto mb-4"
+            className="w-32 h-32 sm:w-40 sm:h-40 md:w-48 md:h-48 rounded-2xl object-cover shadow-2xl border-4 border-white/80 hover:border-green-200 transition-all duration-300 mx-auto mb-4"
           />
           <p className="text-gray-800 font-bold text-xl md:text-2xl leading-tight whitespace-normal">
             {member.name}
@@ -165,10 +165,10 @@ export default function Speakers() {
   };
 
   return (
-    <section id="committee" className="py-20 bg-white">
+    <section id="committee" className="py-14 sm:py-20 bg-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
-          <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4">
+          <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-gray-900 mb-4 text-balance">
             Conference Committees
           </h2>
           <div className="w-24 h-1 bg-gradient-to-r from-green-600 to-green-500 mx-auto mb-6"></div>
@@ -183,7 +183,7 @@ export default function Speakers() {
             return (
               <div
                 key={index}
-                className={`bg-gradient-to-br from-white to-gray-50 border border-gray-100 rounded-3xl shadow-xl hover:shadow-2xl transition-all duration-300 p-8 flex flex-col ${
+                className={`bg-gradient-to-br from-white to-gray-50 border border-gray-100 rounded-3xl shadow-xl hover:shadow-2xl transition-all duration-300 p-4 sm:p-8 flex flex-col ${
                   section.title === "Committee Members" || section.title === "Keynote Speakers" || section.title === "Program Advisory Chair" ? "lg:col-span-2 min-h-[560px] w-full" : "min-h-[380px]"
                 }`}
               >
@@ -201,7 +201,7 @@ export default function Speakers() {
                   {section.entries.map((entry, entryIndex) => (
                     <div
                       key={entryIndex}
-                      className={`border border-green-200/70 rounded-2xl p-6 bg-white/80 backdrop-blur-sm hover:shadow-lg transition-all duration-300 ${
+                      className={`border border-green-200/70 rounded-2xl p-4 sm:p-6 bg-white/80 backdrop-blur-sm hover:shadow-lg transition-all duration-300 ${
                         section.title === "Keynote Speakers" ? "speakers-section" : ""
                       }`}
                       id={section.title === "Keynote Speakers" ? "speakers" : undefined}
@@ -232,8 +232,8 @@ export default function Speakers() {
                           ))}
                         </div>
                       ) : entry.label === "Patron" ? (
-                        <div className="flex justify-end items-center py-4">
-                          <div className="grid grid-cols-2 gap-6">
+                        <div className="flex justify-center sm:justify-end items-center py-4">
+                          <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 w-full">
                             {entry.members.map((member, memberIndex) => (
                               <MemberWithImage key={memberIndex} member={member} />
                             ))}
@@ -241,7 +241,7 @@ export default function Speakers() {
                         </div>
                       ) : (entry.label === "Convenors" || entry.label === "Co-Convenor" || entry.label === "Organising Co-Chairs" || entry.label === "Organising Co-Secretary") ? (
                         <div className="flex justify-between items-center py-4">
-                          <div className="grid grid-cols-2 gap-6 auto-rows-fr w-full">
+                          <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 auto-rows-fr w-full">
                             {entry.members.map((member, memberIndex) => (
                               <MemberWithImage key={memberIndex} member={member} />
                             ))}

@@ -40,7 +40,7 @@ export default function ImportantDates() {
   ];
 
   return (
-    <section id="dates" className="py-20 bg-gradient-to-br from-gray-50 to-green-50">
+    <section id="dates" className="py-14 sm:py-20 bg-gradient-to-br from-gray-50 to-green-50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4">
@@ -52,12 +52,11 @@ export default function ImportantDates() {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 gap-6 overflow-x-auto pb-4">
-        <div className="flex gap-6 min-w-max">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-4 sm:gap-6">
           {dates.map((item, index) => (
             <div
               key={index}
-              className={`bg-white rounded-lg shadow-md overflow-hidden transform transition-all hover:scale-105 hover:shadow-lg w-56 flex flex-col ${
+              className={`bg-white rounded-lg shadow-md overflow-hidden transform transition-all sm:hover:scale-105 hover:shadow-lg w-full flex flex-col ${
                 item.status === 'highlighted'
                   ? 'ring-2 ring-orange-500 ring-opacity-50'
                   : ''
@@ -91,8 +90,6 @@ export default function ImportantDates() {
             </div>
           ))}
         </div>
-      </div>
-
       </div>
     </section>
   );

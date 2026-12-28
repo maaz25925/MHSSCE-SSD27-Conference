@@ -72,10 +72,10 @@ export default function Mumbai() {
   ];
 
   return (
-    <section id="mumbai" className="py-20 bg-gradient-to-br from-gray-50 to-emerald-50">
+    <section id="mumbai" className="py-14 sm:py-20 bg-gradient-to-br from-gray-50 to-emerald-50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4">
+          <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-gray-900 mb-4 text-balance">
             Explore Mumbai
           </h2>
           <div className="w-24 h-1 bg-gradient-to-r from-emerald-600 to-green-500 mx-auto mb-6"></div>
@@ -120,22 +120,23 @@ export default function Mumbai() {
         {selectedAttraction && (
           <div className="fixed inset-0 bg-black/50 backdrop-blur-sm flex items-center justify-center p-4 z-50">
             <div className="bg-white rounded-2xl shadow-2xl max-w-6xl w-full max-h-[90vh] overflow-y-auto">
-              <div className="flex">
-                <div className="w-1/3">
+              <div className="flex flex-col md:flex-row">
+                <div className="w-full md:w-1/3 h-56 md:h-auto">
                   <img
                     src={selectedAttraction.image}
                     alt={selectedAttraction.name}
                     className="w-full h-full object-cover"
                   />
                 </div>
-                <div className="w-2/3 p-6 md:p-8">
+                <div className="w-full md:w-2/3 p-4 sm:p-6 md:p-8">
                   <div className="flex justify-between items-start mb-4">
                     <h3 className="text-2xl md:text-3xl font-bold text-gray-900">
                       {selectedAttraction.name}
                     </h3>
                     <button
                       onClick={() => setSelectedAttraction(null)}
-                      className="bg-gray-100 hover:bg-gray-200 text-gray-800 p-2 rounded-full transition-all"
+                      className="bg-gray-100 hover:bg-gray-200 text-gray-800 p-2 rounded-full transition-all flex-shrink-0 touch-manipulation"
+                      aria-label="Close attraction details"
                     >
                       <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />

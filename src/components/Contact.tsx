@@ -2,10 +2,10 @@ import { Mail, MapPin, Clock } from 'lucide-react';
 
 export default function Contact() {
   return (
-    <section id="contact" className="py-20 bg-white">
+    <section id="contact" className="py-14 sm:py-20 bg-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4">
+          <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-gray-900 mb-4 text-balance">
             Contact Us
           </h2>
           <div className="w-24 h-1 bg-gradient-to-r from-green-600 to-green-500 mx-auto mb-6"></div>
@@ -73,7 +73,7 @@ export default function Contact() {
 
         <div className="mt-16">
           <h3 className="text-2xl font-bold text-gray-900 mb-6 text-center">Location Map</h3>
-          <div className="bg-gray-200 rounded-xl overflow-hidden h-96">
+          <div className="bg-gray-200 rounded-xl overflow-hidden h-64 sm:h-80 md:h-96">
             <iframe
               src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3773.1629243718826!2d72.82826957444166!3d18.968410755342845!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7ce40ffcfcacd%3A0x5d71ff22760f8e77!2sM.H.%20Saboo%20Siddik%20College%20of%20Engineering!5e0!3m2!1sen!2sin!4v1789834726464!5m2!1sen!2sin"
               width="100%"
