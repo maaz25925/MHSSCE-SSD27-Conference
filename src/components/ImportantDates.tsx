@@ -11,29 +11,29 @@ export default function ImportantDates() {
     },
     {
       icon: <FileText className="w-6 h-6" />,
-      title: "Paper Submission",
-      date: "February, 2027",
+      title: "Paper Submission Deadline",
+      date: "1st February, 2027",
       status: "upcoming",
       color: "from-green-600 to-green-700"
     },
     {
       icon: <CheckCircle className="w-6 h-6" />,
-      title: "Notification of Acceptance",
-      date: "March, 2027",
+      title: "Review and Notification",
+      date: "1st March, 2027",
       status: "upcoming",
       color: "from-emerald-600 to-emerald-700"
     },
     {
       icon: <Users className="w-6 h-6" />,
-      title: "Final Camera Ready Paper",
-      date: "Early April, 2027",
+      title: "Final Camera-Ready Submission",
+      date: "10th March, 2027",
       status: "upcoming",
       color: "from-emerald-600 to-emerald-700"
     },
     {
       icon: <Calendar className="w-6 h-6" />,
-      title: "Date of Conference",
-      date: "3rd & 4th April 2027",
+      title: "Conference Dates",
+      date: "2nd & 3rd April 2027 (Hybrid Mode: In-person & Online)",
       status: "highlighted",
       color: "from-orange-600 to-red-600"
     }
@@ -84,7 +84,7 @@ export default function ImportantDates() {
 
                 {item.status === 'highlighted' && (
                   <span className="inline-block mt-2 px-2 py-1 bg-orange-100 text-orange-800 text-xs font-semibold rounded-full">
-                    Main Event
+                    {/* Main Event */}
                   </span>
                 )}
               </div>

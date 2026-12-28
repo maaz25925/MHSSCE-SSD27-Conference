@@ -54,7 +54,9 @@ export default function Hero() {
 
         <div className="flex flex-col sm:flex-row gap-4 justify-center">
           <button className="px-8 py-4 bg-white text-green-600 rounded-lg font-semibold hover:bg-gray-100 transition-all transform hover:scale-105 shadow-xl">
-            Submit Paper
+            <a href="https://cmt3.research.microsoft.com/AISmartSSD2027" target='_blank'>
+              Submit Paper
+            </a>
           </button>
           <a
             href="#registration"
@@ -62,10 +64,15 @@ export default function Hero() {
           >
             Register Now
           </a>
-          <button className="px-8 py-4 bg-white/10 backdrop-blur-sm border-2 border-white/50 text-white rounded-lg font-semibold hover:bg-white/20 transition-all transform hover:scale-105 flex items-center gap-2 justify-center">
-            <Download className="w-5 h-5" />
-            Brochure
-          </button>
+          <a
+            href="/docs/AISmartSSD%202027%20Brochure.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="w-full sm:w-auto px-5 py-3 sm:px-8 sm:py-4 text-sm sm:text-base bg-white/10 backdrop-blur-sm border-2 border-white/50 text-white rounded-lg font-semibold hover:bg-white/20 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/80 transition-all duration-200 sm:hover:scale-105 flex items-center justify-center gap-2 whitespace-nowrap"
+          >
+            <Download className="w-4 h-4 sm:w-5 sm:h-5 shrink-0" aria-hidden="true" />
+            <span>Brochure</span>
+          </a>
         </div>
 
         <div className="mt-16 grid grid-cols-1 sm:grid-cols-3 gap-6 max-w-4xl mx-auto">
